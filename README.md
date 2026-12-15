@@ -13,6 +13,12 @@ All files are currently stored in the repository root:
 - `PROJECT_SUMMARY.md` — brief project summary.
 - `dataset_profile.csv`, `delivery_status_counts.csv`, `delay_by_shipment_mode.csv` — supporting analysis tables.
 
+## Project presentation video
+
+[▶ Watch the FedEx Logistics EDA presentation](https://drive.google.com/file/d/1j14PYXjpBlzmh9KzDB3ikqQIxsEt0gG_/view?usp=sharing)
+
+Make sure the Google Drive file's General access is set to **Anyone with the link** so reviewers can watch it.
+
 ## Run the notebook
 
 1. Download or clone this repository.
